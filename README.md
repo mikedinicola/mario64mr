@@ -121,9 +121,9 @@ The ROM can't be swapped in the app: the tool builds the game code from it, so i
 ## Playing
 
 **The window**
-- The game starts in a flat window, played with a paired gamepad, Sense controllers or a keyboard.
-  **Open a window into the game** puts it in your room, in 3D behind a window floating in front of you, its edges
-  fading out into your room. Press the Digital Crown to go back to the flat window.
+- The game opens in your room, in 3D behind a window floating in front of you, its edges fading out into your room.
+  Play with a paired gamepad, Sense controllers or a keyboard. Press the Digital Crown to go to a flat window, and
+  **Open a window into the game** there to come back.
 - Pinch its edge or the handle under it to move it, with both hands to resize it, or just look at the edge or the
   handle and pinch from where you are.
 - Squeeze the window shut with both hands and it closes into a cartridge: pinch it to pick it up and throw it (it
@@ -301,7 +301,7 @@ A to pick, B to go back. Changes apply at once, and are kept between runs.
 | Game › Hands | Gloves: Mario's white gloves, following your fingers joint by joint, over your hands wherever the game is (the window, the level, Mario out in your room), your own hands everywhere else. Your own: visionOS draws your hands over everything, as other apps do. Gloves don't show on hands holding Sense controllers |
 | Game › Diorama walls | Cut away (default): in a diorama, the walls and ceilings on your side of a room are left out so you see in, and so is any wall between you and Mario. Shown: every wall drawn |
 | Game › HUD | The lives, coins and stars counters on or off |
-| Room › Start in | Window (default): the app opens on the cartridge. Diorama: it opens on a diorama, its base on the table in front of you (or the floor, if it finds no table in 3 seconds), the title and file select in a window over it until the first level rises out of the base. The Digital Crown out of it opens the window as usual |
+| Room › Start in | Window (default): the app opens on the window in your room. Diorama: it opens on a diorama, its base on the table in front of you (or the floor, if it finds no table in 3 seconds), the title and file select in a window over it until the first level rises out of the base. The Digital Crown out of it opens the window as usual |
 | Room › Surroundings | Your room (default), or one of the game's courses all round you ([Surroundings](#surroundings)) |
 | Room › Room nearby | With a course round you: Hidden (the course everywhere), or your room kept 2, 4 or 6 m round you |
 | Room › Room mesh | Shown: the room as the game has it, what Mario stands on and bumps into out in it (and on the Mario 128 stage), drawn over it see-through and outlined: floors green, walls orange, ceilings red. For finding the invisible walls a scan left (a curtain, a chair's back, a bit of floor that came out as a slope). Where the scan has a gap in a table or the floor that the headset's plane detection did find (a dark tabletop, a rug in dim light), the plane is laid in, in 5 cm strips, solid for Mario too; and where the scan is lumpy within 2.5 cm of a plane (a rug, a tabletop), it's put flat onto it. What visionOS labels floor, table, seat or bed is smoothed; what it takes for walls is straightened onto the wall's plane (within 3 cm), and where the scan has none of a wall, it's laid in. Hidden by default |
